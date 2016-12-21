@@ -1,1 +1,1 @@
-Welcome to the MyStudy wiki!
+**# 자바 공부자료 페이지 입니다**

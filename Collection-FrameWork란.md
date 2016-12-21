@@ -14,7 +14,7 @@ public class ArrayListDemo {
  
     public static void main(String[] args) {
         String[] arrayObj = new String[2];
-        ![](C:\Study\Collections FrameWork.jpg)
+        // 배열의 크기 지정--> 생성후 변경 불가
         arrayObj[0] = "one";
         arrayObj[1] = "two";
         // arrayObj[2] = "three"; 오류가 발생한다.
@@ -37,6 +37,8 @@ public class ArrayListDemo {
         }
     }
 }
+
+
 실행결과)<br>
 one <br>
 two <br>

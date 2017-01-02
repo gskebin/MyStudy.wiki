@@ -92,3 +92,17 @@ add(1,2,function(result){ <br>
 return을 이용하여 반환값을 반환하지 않음.
 
 
+<h1>설치 및 사용방법</h1>
+
+기본적으로 Node.js 사이트에 들어가서 다운을 받는데 LTS 버젼이 안정적
+
+사이트에서 Doc로 들어가면 여러가지 문서들을 볼 수 있는데 단계가 4가지다.
+
+0:Deprecated (쓰지마라)
+1:Experimental (실험중)
+2:Stable(안정화버젼)
+3:Locked(변경X)
+
+
+
+

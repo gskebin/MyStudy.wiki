@@ -18,10 +18,9 @@ var readline = require('readline'); <br>
 
 <h1>모듈의 종류</h1>
 
-1. 기본 모듈
+1.기본 모듈
 
 기본 Node.js 를 깔면 제공됨.
-
 
 프로세스 환경 - os , process , cluster
 

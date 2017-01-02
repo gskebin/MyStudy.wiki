@@ -63,22 +63,15 @@ ex) global.console.log(); == console.log();
 
 <h3>주요 전역 객체</h3>
 
-process
-console
-Buffer(클래스)
-require
-__filename,__dirname
-module
-exports
-Timeout 함수
+process : 현재 동작중인 프로세스의 정보 <br>
+console : 콘솔 출력 <br>
+Buffer(클래스) :  이진 데이터를 다루는 버퍼 클래스 <br>
+require : 모듈 로딩 <br>
+__filename,__dirname : 언더스코어(_)가 2개. 현재 폴더 경로와 파일 경로 <br>
+module: 로딩된 모듈정보와 모듈로 타입,객체노출시키기 <br>
+exports <br>
+Timeout 함수:타이머와 반복용 함수 제공<br>
 
-process: 현재 동작중인 프로세스의 정보
-console: 콘솔 출력
-Buffer: 이진 데이터를 다루는 버퍼 클래스
-require : 모듈 로딩
-__filename,__dirname : 언더스코어(_)가 2개. 현재 폴더 경로와 파일 경로
-module,exports : 로딩된 모듈정보와 모듈로 타입,객체노출시키기
-Timeout:타이머와 반복용 함수 제공
 
 
 

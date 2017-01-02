@@ -61,3 +61,19 @@ add(1,2,function(result){ <br>
 
 비동기 코드를 사용(호출)할 때는 ,동작의 결과를 콜백함수의 파라미터로 입력한다.
 return을 이용하여 반환값을 반환하지 않음.
+
+<h1>에러 처리</h1>
+
+동기식은 try catch 문을 사용한다.
+
+비동기식은 보통 콜백함수 인자값중 error가 있다.
+
+ex)
+
+callbackFunc(arg1,arg2,function(error,result){ <br>
+  if(error){  <br>
+    //에러처리 <br>
+   return; <br>
+} <br>
+  //정상처리 <br>
+} <br>

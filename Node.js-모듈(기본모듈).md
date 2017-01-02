@@ -18,7 +18,7 @@ var readline = require('readline'); <br>
 
 <h1>모듈의 종류</h1>
 
-1.기본 모듈
+기본 모듈
 
 기본 Node.js 를 깔면 제공됨.
 
@@ -28,9 +28,7 @@ var readline = require('readline'); <br>
 
 네트워크 모듈 - http , https , dgram ,dns
 
-
-
-2. 확장 모듈
+확장 모듈
 
 npm으로 별도 설치 요망.
 
